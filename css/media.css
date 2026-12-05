@@ -1,0 +1,95 @@
+@media (min-width: 992px) {
+  .section-title {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .hero-title {
+    font-size: 3.75rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .hero-visual {
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .hero-float.br {
+    right: -0.5rem;
+    top: -1rem;
+    width: 72px;
+    height: 72px;
+    font-size: 1.4rem;
+  }
+  .hero-float.tl {
+    left: -0.5rem;
+    bottom: -1rem;
+    width: 64px;
+    height: 64px;
+  }
+}
+
+@media (min-width: 768px) {
+  .tech-tab-btn {
+    padding: 1rem 2rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .contact-form-wrap {
+    padding: 3rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .contact-side {
+    padding: 3rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  #hero {
+    padding-top: 7rem;
+    min-height: auto;
+  }
+  .hero-title {
+    font-size: 2.25rem;
+  }
+  .hero-desc {
+    font-size: 1.1rem;
+  }
+  .hero-stats {
+    gap: 1.25rem;
+  }
+  .hero-stat .num {
+    font-size: 1.6rem;
+  }
+  .testimonial-card {
+    padding: 1.75rem;
+  }
+  .testimonial-quote {
+    font-size: 1.05rem;
+  }
+  .author-metric {
+    display: none !important;
+  }
+  .section-sub {
+    font-size: 1.05rem;
+  }
+  .contact-form-wrap h3 {
+    font-size: 1.35rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-stat {
+    min-width: 80px;
+  }
+  .btn-outline-hero,
+  .btn-cta.lg {
+    width: 100%;
+  }
+}

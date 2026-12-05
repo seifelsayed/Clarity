@@ -1,0 +1,2154 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clarity - Digital Solutions Platform</title>
+    <link rel="icon" href="./assets/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/media.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="header">
+      <div class="container-xl px-3 px-lg-4">
+        <input
+          type="checkbox"
+          id="navToggle"
+          class="nav-toggle-input"
+          aria-hidden="true"
+        />
+        <nav class="d-flex align-items-center justify-content-between py-3">
+          <div class="d-flex align-items-center gap-5">
+            <a
+              href="#hero"
+              class="d-flex align-items-center gap-2 text-decoration-none"
+            >
+              <div class="brand-icon"><i class="fa-solid fa-cube"></i></div>
+              <span class="brand-name">Clarity</span>
+            </a>
+            <div class="d-none d-xl-flex align-items-center gap-4">
+              <a href="#hero" class="nav-link-custom text-decoration-none"
+                >Home</a
+              >
+
+              <div class="mega-parent" id="servicesMegaParent">
+                <button
+                  class="nav-link-custom text-decoration-none bg-transparent border-0 p-0 d-inline-flex align-items-center"
+                  id="servicesMenuBtn"
+                  aria-expanded="false"
+                >
+                  Services <i class="fa-solid fa-chevron-down chev-rotate"></i>
+                </button>
+                <div class="mega-menu" id="servicesMegaMenu">
+                  <div class="row g-4">
+                    <div class="col-lg-4">
+                      <h3 class="mega-title">Development</h3>
+                      <a href="#services" class="mega-link">
+                        <div class="mega-icon">
+                          <i class="fa-solid fa-code"></i>
+                        </div>
+                        <div>
+                          <div class="ttl">Web Development</div>
+                          <div class="desc">
+                            Custom web applications &amp; websites
+                          </div>
+                        </div>
+                      </a>
+                      <a href="#services" class="mega-link">
+                        <div class="mega-icon">
+                          <i class="fa-solid fa-mobile-screen"></i>
+                        </div>
+                        <div>
+                          <div class="ttl">Mobile Apps</div>
+                          <div class="desc">iOS &amp; Android native apps</div>
+                        </div>
+                      </a>
+                      <a href="#services" class="mega-link">
+                        <div class="mega-icon">
+                          <i class="fa-solid fa-palette"></i>
+                        </div>
+                        <div>
+                          <div class="ttl">UI/UX Design</div>
+                          <div class="desc">User-centered design solutions</div>
+                        </div>
+                      </a>
+                    </div>
+                    <div class="col-lg-4">
+                      <h3 class="mega-title">Infrastructure &amp; AI</h3>
+                      <a href="#services" class="mega-link">
+                        <div class="mega-icon">
+                          <i class="fa-solid fa-cloud"></i>
+                        </div>
+                        <div>
+                          <div class="ttl">Cloud Solutions</div>
+                          <div class="desc">Scalable cloud infrastructure</div>
+                        </div>
+                      </a>
+                      <a href="#services" class="mega-link">
+                        <div class="mega-icon">
+                          <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <div>
+                          <div class="ttl">AI &amp; Machine Learning</div>
+                          <div class="desc">
+                            Intelligent automation solutions
+                          </div>
+                        </div>
+                      </a>
+                      <a href="#services" class="mega-link">
+                        <div class="mega-icon">
+                          <i class="fa-solid fa-database"></i>
+                        </div>
+                        <div>
+                          <div class="ttl">Data Solutions</div>
+                          <div class="desc">
+                            Database &amp; analytics platforms
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                    <div class="col-lg-4">
+                      <h3 class="mega-title">Marketing</h3>
+                      <a href="#services" class="mega-link">
+                        <div class="mega-icon">
+                          <i class="fa-solid fa-bullhorn"></i>
+                        </div>
+                        <div>
+                          <div class="ttl">Digital Marketing</div>
+                          <div class="desc">SEO, SEM &amp; social media</div>
+                        </div>
+                      </a>
+                      <a href="#services" class="mega-link">
+                        <div class="mega-icon">
+                          <i class="fa-solid fa-pen-nib"></i>
+                        </div>
+                        <div>
+                          <div class="ttl">Content Strategy</div>
+                          <div class="desc">Engaging content creation</div>
+                        </div>
+                      </a>
+                      <div class="mega-help mt-3">
+                        <h4>Need help choosing?</h4>
+                        <p>
+                          Talk to our experts to find the perfect solution for
+                          your business.
+                        </p>
+                        <a href="#contact" class="text-decoration-none"
+                          >Contact us
+                          <i
+                            class="fa-solid fa-arrow-right ms-1"
+                            style="font-size: 0.7rem"
+                          ></i
+                        ></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <a href="#technology" class="nav-link-custom text-decoration-none"
+                >Technology</a
+              >
+              <a
+                href="#testimonials"
+                class="nav-link-custom text-decoration-none"
+                >Testimonials</a
+              >
+              <a href="#faq" class="nav-link-custom text-decoration-none"
+                >FAQ</a
+              >
+              <a href="#contact" class="nav-link-custom text-decoration-none"
+                >Contact</a
+              >
+            </div>
+          </div>
+
+          <div class="d-none d-xl-flex align-items-center gap-2">
+            <button class="btn btn-link btn-signin text-decoration-none">Sign In</button>
+            <a href="#contact" class="btn btn-cta rounded-pill border-0 text-decoration-none"
+              >Get Started</a
+            >
+          </div>
+
+          <label
+            for="navToggle"
+            class="mobile-toggle d-xl-none"
+            aria-label="Open menu"
+          >
+            <i class="fa-solid fa-bars icon-open"></i>
+            <i class="fa-solid fa-xmark icon-close"></i>
+          </label>
+        </nav>
+
+        <!-- Mobile menu -->
+        <div class="mobile-menu d-xl-none" id="mobileMenu">
+          <a
+            href="#hero"
+            class="nav-link-custom text-decoration-none mobile-nav-close"
+            >Home</a
+          >
+          <input
+            type="checkbox"
+            id="mobileServicesToggle"
+            class="mobile-services-input"
+            aria-hidden="true"
+          />
+          <label class="mobile-accordion-btn" for="mobileServicesToggle">
+            <span>Services</span>
+            <i
+              class="fa-solid fa-chevron-down chev-rotate"
+              id="mobileServicesChev"
+            ></i>
+          </label>
+          <div class="mobile-accordion-content" id="mobileServicesContent">
+            <div class="mb-2">
+              <div class="mega-title mt-2">Development</div>
+              <a
+                href="#services"
+                class="mobile-service-link text-decoration-none mobile-nav-close"
+                ><i class="fa-solid fa-code"></i><span>Web Development</span></a
+              >
+              <a
+                href="#services"
+                class="mobile-service-link text-decoration-none mobile-nav-close"
+                ><i class="fa-solid fa-mobile-screen"></i
+                ><span>Mobile Apps</span></a
+              >
+              <a
+                href="#services"
+                class="mobile-service-link text-decoration-none mobile-nav-close"
+                ><i class="fa-solid fa-palette"></i><span>UI/UX Design</span></a
+              >
+            </div>
+            <div class="mb-2">
+              <div class="mega-title mt-2">Infrastructure &amp; AI</div>
+              <a
+                href="#services"
+                class="mobile-service-link text-decoration-none mobile-nav-close"
+                ><i class="fa-solid fa-cloud"></i
+                ><span>Cloud Solutions</span></a
+              >
+              <a
+                href="#services"
+                class="mobile-service-link text-decoration-none mobile-nav-close"
+                ><i class="fa-solid fa-brain"></i
+                ><span>AI &amp; Machine Learning</span></a
+              >
+              <a
+                href="#services"
+                class="mobile-service-link text-decoration-none mobile-nav-close"
+                ><i class="fa-solid fa-database"></i
+                ><span>Data Solutions</span></a
+              >
+            </div>
+            <div class="mb-2">
+              <div class="mega-title mt-2">Marketing</div>
+              <a
+                href="#services"
+                class="mobile-service-link text-decoration-none mobile-nav-close"
+                ><i class="fa-solid fa-bullhorn"></i
+                ><span>Digital Marketing</span></a
+              >
+              <a
+                href="#services"
+                class="mobile-service-link text-decoration-none mobile-nav-close"
+                ><i class="fa-solid fa-pen-nib"></i
+                ><span>Content Strategy</span></a
+              >
+            </div>
+            <div class="mega-help mt-2 mb-2">
+              <h4>Need help choosing?</h4>
+              <p>
+                Talk to our experts to find the perfect solution for your
+                business.
+              </p>
+              <a href="#contact" class="text-decoration-none mobile-nav-close"
+                >Contact us
+                <i
+                  class="fa-solid fa-arrow-right ms-1"
+                  style="font-size: 0.7rem"
+                ></i
+              ></a>
+            </div>
+          </div>
+          <a
+            href="#technology"
+            class="nav-link-custom text-decoration-none mobile-nav-close"
+            >Technology</a
+          >
+          <a
+            href="#testimonials"
+            class="nav-link-custom text-decoration-none mobile-nav-close"
+            >Testimonials</a
+          >
+          <a
+            href="#faq"
+            class="nav-link-custom text-decoration-none mobile-nav-close"
+            >FAQ</a
+          >
+          <a
+            href="#contact"
+            class="nav-link-custom text-decoration-none mobile-nav-close"
+            >Contact</a
+          >
+          <div class="mobile-cta-stack">
+            <button class="btn btn-outline-secondary rounded-pill btn-signin-mobile w-100">Sign In</button>
+            <a
+              href="#contact"
+              class="btn-cta text-decoration-none text-center mobile-nav-close"
+              >Get Started</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Hero Section -->
+    <section id="hero">
+      <div class="container-xl px-3 px-lg-4">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-7">
+            <div class="pe-lg-4">
+              <div class="hero-badge">
+                <i class="fa-solid fa-rocket"></i>
+                <span>Transforming Digital Experiences</span>
+              </div>
+              <h1 class="hero-title">
+                <span class="text-grad-hero d-block">Digital Solutions</span>
+                <span class="line-dark d-block">That Drive</span>
+                <span class="text-grad-accent d-block">Growth</span>
+              </h1>
+              <p class="hero-desc">
+                We craft innovative digital experiences that transform
+                businesses and accelerate growth. From cutting-edge web
+                applications to mobile solutions, we deliver technology that
+                makes a difference.
+              </p>
+              <div class="d-flex flex-column flex-sm-row gap-3 mb-2">
+                <a href="#contact" class="btn btn-cta lg rounded-pill border-0 text-decoration-none">
+                  Start Your Project
+                  <i class="fa-solid fa-arrow-right ms-2"></i>
+                </a>
+                <button class="btn btn-outline-hero rounded-pill">
+                  <i class="fa-solid fa-play me-2"></i>
+                  Watch Demo
+                </button>
+              </div>
+              <div class="hero-stats">
+                <div class="hero-stat">
+                  <div class="num">500+</div>
+                  <div class="label">Projects Delivered</div>
+                </div>
+                <div class="hero-stat">
+                  <div class="num">98%</div>
+                  <div class="label">Client Satisfaction</div>
+                </div>
+                <div class="hero-stat">
+                  <div class="num">24/7</div>
+                  <div class="label">Support</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="hero-visual">
+              <div class="hero-visual-back"></div>
+              <div class="hero-visual-card">
+                <img
+                  src="./assets/hero-img-sGwnWbTh.png"
+                  alt="Modern digital workspace with multiple screens showing web development, mobile apps, and analytics dashboards"
+                />
+              </div>
+              <div class="hero-float br">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <div class="hero-float tl">
+                <i class="fa-solid fa-mobile-screen"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <div class="container-xl px-3 px-lg-4">
+        <div class="text-center mb-5 pb-3">
+          <div class="section-badge mb-4">
+            <i class="fa-solid fa-gears"></i>
+            <span>Our Services</span>
+          </div>
+          <h2 class="section-title">
+            <span class="dark">Comprehensive</span>
+            <span class="text-grad"> Digital Solutions</span>
+          </h2>
+          <p class="section-sub">
+            From concept to deployment, we provide end-to-end digital services
+            that transform your business and engage your customers.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon bg-grad-primary-br">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <h3>Web Development</h3>
+              <p>
+                Custom web applications built with cutting-edge technologies.
+                Responsive, scalable, and optimized for performance.
+              </p>
+              <ul class="service-list">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>React &amp; Next.js Development</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>E-commerce Solutions</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Progressive Web Apps</span>
+                </li>
+              </ul>
+              <a href="#contact" class="learn-more text-decoration-none"
+                >Learn More <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon bg-grad-accent">
+                <i class="fa-solid fa-mobile-screen"></i>
+              </div>
+              <h3>Mobile Applications</h3>
+              <p>
+                Native and cross-platform mobile apps that deliver exceptional
+                user experiences across all devices.
+              </p>
+              <ul class="service-list">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>iOS &amp; Android Development</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>React Native &amp; Flutter</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>App Store Optimization</span>
+                </li>
+              </ul>
+              <a href="#contact" class="learn-more text-decoration-none"
+                >Learn More <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon bg-grad-mix">
+                <i class="fa-solid fa-cloud"></i>
+              </div>
+              <h3>Cloud Solutions</h3>
+              <p>
+                Scalable cloud infrastructure and services that grow with your
+                business needs and ensure maximum uptime.
+              </p>
+              <ul class="service-list">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>AWS &amp; Azure Integration</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>DevOps &amp; CI/CD</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Microservices Architecture</span>
+                </li>
+              </ul>
+              <a href="#contact" class="learn-more text-decoration-none"
+                >Learn More <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon bg-grad-tri">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <h3>AI &amp; Machine Learning</h3>
+              <p>
+                Intelligent solutions powered by artificial intelligence and
+                machine learning to automate and optimize processes.
+              </p>
+              <ul class="service-list">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Predictive Analytics</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Natural Language Processing</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i><span>Computer Vision</span>
+                </li>
+              </ul>
+              <a href="#contact" class="learn-more text-decoration-none"
+                >Learn More <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div
+                class="service-icon"
+                style="
+                  background: linear-gradient(
+                    to bottom right,
+                    var(--accent),
+                    var(--secondary)
+                  );
+                "
+              >
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+              <h3>Digital Marketing</h3>
+              <p>
+                Data-driven marketing strategies that increase brand visibility
+                and drive customer engagement across all channels.
+              </p>
+              <ul class="service-list">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>SEO &amp; SEM Optimization</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Social Media Management</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i><span>Content Strategy</span>
+                </li>
+              </ul>
+              <a href="#contact" class="learn-more text-decoration-none"
+                >Learn More <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div
+                class="service-icon"
+                style="
+                  background: linear-gradient(
+                    to bottom right,
+                    var(--secondary),
+                    var(--primary)
+                  );
+                "
+              >
+                <i class="fa-solid fa-palette"></i>
+              </div>
+              <h3>UI/UX Design</h3>
+              <p>
+                User-centered design that creates intuitive, beautiful, and
+                accessible digital experiences that users love.
+              </p>
+              <ul class="service-list">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>User Research &amp; Testing</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Wireframing &amp; Prototyping</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i><span>Design Systems</span>
+                </li>
+              </ul>
+              <a href="#contact" class="learn-more text-decoration-none"
+                >Learn More <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Technology Section -->
+    <section id="technology">
+      <div class="container-xl px-3 px-lg-4">
+        <div class="text-center mb-5 pb-3">
+          <div class="section-badge mb-4">
+            <i class="fa-solid fa-gear"></i>
+            <span>Technology Stack</span>
+          </div>
+          <h2 class="section-title">
+            <span class="dark">Cutting-Edge</span>
+            <span class="text-grad"> Technologies</span>
+          </h2>
+          <p class="section-sub">
+            We leverage the latest technologies and frameworks to build
+            scalable, secure, and high-performance solutions.
+          </p>
+        </div>
+
+        <input
+          type="radio"
+          name="tech"
+          id="tab-frontend"
+          class="tech-input"
+          checked
+          hidden
+        />
+        <input
+          type="radio"
+          name="tech"
+          id="tab-backend"
+          class="tech-input"
+          hidden
+        />
+        <input
+          type="radio"
+          name="tech"
+          id="tab-mobile"
+          class="tech-input"
+          hidden
+        />
+        <input
+          type="radio"
+          name="tech"
+          id="tab-cloud"
+          class="tech-input"
+          hidden
+        />
+        <input
+          type="radio"
+          name="tech"
+          id="tab-database"
+          class="tech-input"
+          hidden
+        />
+
+        <div class="tech-tabs" id="techTabs">
+          <label class="tech-tab-btn" for="tab-frontend"
+            ><i class="fa-solid fa-code"></i>Frontend</label
+          >
+          <label class="tech-tab-btn" for="tab-backend"
+            ><i class="fa-solid fa-server"></i>Backend</label
+          >
+          <label class="tech-tab-btn" for="tab-mobile"
+            ><i class="fa-solid fa-mobile-screen"></i>Mobile</label
+          >
+          <label class="tech-tab-btn" for="tab-cloud"
+            ><i class="fa-solid fa-cloud"></i>Cloud &amp; DevOps</label
+          >
+          <label class="tech-tab-btn" for="tab-database"
+            ><i class="fa-solid fa-database"></i>Database</label
+          >
+        </div>
+        <div class="panels">
+          <div class="tech-panel panel-frontend" data-panel="frontend">
+            <div class="tech-panel-head">
+              <h3>Frontend Technologies</h3>
+              <p>
+                Modern frameworks and libraries for creating exceptional user
+                interfaces
+              </p>
+            </div>
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-blue">
+                  <div class="t-icon"><i class="fa-brands fa-react"></i></div>
+                  <h4>React.js</h4>
+                  <p>
+                    Component-based library for building interactive user
+                    interfaces with virtual DOM
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">JSX</span
+                    ><span class="tech-tag">Hooks</span
+                    ><span class="tech-tag">Redux</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-black">
+                  <div class="t-icon">
+                    <span style="font-weight: 800; font-size: 1.4rem"
+                      >Next</span
+                    >
+                  </div>
+                  <h4>Next.js</h4>
+                  <p>
+                    Full-stack React framework with server-side rendering and
+                    static generation
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">SSR</span
+                    ><span class="tech-tag">SSG</span
+                    ><span class="tech-tag">API Routes</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-green">
+                  <div class="t-icon"><i class="fa-brands fa-vuejs"></i></div>
+                  <h4>Vue.js</h4>
+                  <p>
+                    Progressive framework for building user interfaces with
+                    excellent developer experience
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Composition API</span
+                    ><span class="tech-tag">Vuex</span
+                    ><span class="tech-tag">Nuxt</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-orange">
+                  <div class="t-icon"><i class="fa-brands fa-angular"></i></div>
+                  <h4>Angular</h4>
+                  <p>
+                    Comprehensive platform for building scalable web
+                    applications
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">TypeScript</span
+                    ><span class="tech-tag">RxJS</span
+                    ><span class="tech-tag">CLI</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-cyan">
+                  <div class="t-icon"><i class="fa-solid fa-wind"></i></div>
+                  <h4>Tailwind CSS</h4>
+                  <p>Utility-first CSS framework for rapid UI development</p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">JIT</span
+                    ><span class="tech-tag">Components</span
+                    ><span class="tech-tag">Responsive</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-purple">
+                  <div class="t-icon"><i class="fa-solid fa-bolt"></i></div>
+                  <h4>Vite</h4>
+                  <p>
+                    Next generation frontend tooling with lightning fast builds
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">HMR</span
+                    ><span class="tech-tag">ESM</span
+                    ><span class="tech-tag">Rollup</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-panel panel-backend" data-panel="backend">
+            <div class="tech-panel-head">
+              <h3>Backend Technologies</h3>
+              <p>
+                Robust server-side technologies for scalable and secure
+                applications
+              </p>
+            </div>
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-green2">
+                  <div class="t-icon"><i class="fa-brands fa-node-js"></i></div>
+                  <h4>Node.js</h4>
+                  <p>
+                    JavaScript runtime built on Chrome's V8 engine for
+                    server-side development
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Express.js</span
+                    ><span class="tech-tag">NPM</span
+                    ><span class="tech-tag">TypeScript</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-blue2">
+                  <div class="t-icon"><i class="fa-brands fa-python"></i></div>
+                  <h4>Python</h4>
+                  <p>
+                    Versatile programming language with powerful frameworks for
+                    web development
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Django</span
+                    ><span class="tech-tag">FastAPI</span
+                    ><span class="tech-tag">Flask</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-red">
+                  <div class="t-icon">
+                    <span style="font-weight: 800; font-size: 1.2rem">Go</span>
+                  </div>
+                  <h4>Golang</h4>
+                  <p>
+                    Fast, statically typed language designed for modern software
+                    development
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Gin</span
+                    ><span class="tech-tag">Goroutines</span
+                    ><span class="tech-tag">Microservices</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-indigo">
+                  <div class="t-icon"><i class="fa-brands fa-java"></i></div>
+                  <h4>Java</h4>
+                  <p>
+                    Enterprise-grade platform with robust frameworks for
+                    large-scale applications
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Spring Boot</span
+                    ><span class="tech-tag">Hibernate</span
+                    ><span class="tech-tag">Maven</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-blue">
+                  <div class="t-icon">
+                    <span style="font-weight: 800; font-size: 1.1rem"
+                      >.NET</span
+                    >
+                  </div>
+                  <h4>.NET Core</h4>
+                  <p>
+                    Cross-platform framework for building modern, cloud-based
+                    applications
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">C#</span
+                    ><span class="tech-tag">Entity Framework</span
+                    ><span class="tech-tag">Azure</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-rose">
+                  <div class="t-icon"><i class="fa-solid fa-gem"></i></div>
+                  <h4>Ruby</h4>
+                  <p>Dynamic language focused on simplicity and productivity</p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Rails</span
+                    ><span class="tech-tag">Sinatra</span
+                    ><span class="tech-tag">RubyGems</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-panel panel-mobile" data-panel="mobile">
+            <div class="tech-panel-head">
+              <h3>Mobile Technologies</h3>
+              <p>
+                Native and cross-platform solutions for iOS and Android
+                development
+              </p>
+            </div>
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-blue">
+                  <div class="t-icon"><i class="fa-brands fa-react"></i></div>
+                  <h4>React Native</h4>
+                  <p>
+                    Cross-platform mobile development using React and JavaScript
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Expo</span
+                    ><span class="tech-tag">Navigation</span
+                    ><span class="tech-tag">Redux</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-cyan">
+                  <div class="t-icon"><i class="fa-solid fa-feather"></i></div>
+                  <h4>Flutter</h4>
+                  <p>
+                    Google's UI toolkit for building natively compiled
+                    applications
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Dart</span
+                    ><span class="tech-tag">Widgets</span
+                    ><span class="tech-tag">Material</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-black">
+                  <div class="t-icon"><i class="fa-brands fa-apple"></i></div>
+                  <h4>iOS Native</h4>
+                  <p>Native iOS development using Swift and Xcode</p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Swift</span
+                    ><span class="tech-tag">SwiftUI</span
+                    ><span class="tech-tag">Core Data</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-green2">
+                  <div class="t-icon"><i class="fa-brands fa-android"></i></div>
+                  <h4>Android Native</h4>
+                  <p>
+                    Native Android development using Kotlin and Android Studio
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Kotlin</span
+                    ><span class="tech-tag">Jetpack</span
+                    ><span class="tech-tag">Room</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-purple">
+                  <div class="t-icon"><i class="fa-solid fa-code"></i></div>
+                  <h4>Xamarin</h4>
+                  <p>Microsoft's cross-platform solution using C# and .NET</p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">C#</span
+                    ><span class="tech-tag">Forms</span
+                    ><span class="tech-tag">MVVM</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-orange">
+                  <div class="t-icon"><i class="fa-solid fa-globe"></i></div>
+                  <h4>PWA</h4>
+                  <p>
+                    Progressive Web Apps with native-like mobile experiences
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Service Worker</span
+                    ><span class="tech-tag">Manifest</span
+                    ><span class="tech-tag">Offline</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-panel panel-cloud" data-panel="cloud">
+            <div class="tech-panel-head">
+              <h3>Cloud &amp; DevOps</h3>
+              <p>Modern cloud infrastructure and deployment technologies</p>
+            </div>
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-aws">
+                  <div class="t-icon"><i class="fa-brands fa-aws"></i></div>
+                  <h4>Amazon AWS</h4>
+                  <p>
+                    Comprehensive cloud computing platform with extensive
+                    services
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">EC2</span
+                    ><span class="tech-tag">Lambda</span
+                    ><span class="tech-tag">S3</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-blue2">
+                  <div class="t-icon">
+                    <i class="fa-brands fa-microsoft"></i>
+                  </div>
+                  <h4>Microsoft Azure</h4>
+                  <p>
+                    Enterprise cloud platform with integrated development tools
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">App Service</span
+                    ><span class="tech-tag">Functions</span
+                    ><span class="tech-tag">DevOps</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-red">
+                  <div class="t-icon"><i class="fa-brands fa-google"></i></div>
+                  <h4>Google Cloud</h4>
+                  <p>
+                    Google's cloud computing platform with AI and ML
+                    capabilities
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Compute Engine</span
+                    ><span class="tech-tag">Cloud Run</span
+                    ><span class="tech-tag">BigQuery</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-docker">
+                  <div class="t-icon"><i class="fa-brands fa-docker"></i></div>
+                  <h4>Docker</h4>
+                  <p>
+                    Containerization platform for consistent application
+                    deployment
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Containers</span
+                    ><span class="tech-tag">Images</span
+                    ><span class="tech-tag">Compose</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-k8s">
+                  <div class="t-icon">
+                    <span style="font-weight: 800; font-size: 1rem">K8s</span>
+                  </div>
+                  <h4>Kubernetes</h4>
+                  <p>
+                    Container orchestration system for automating deployment and
+                    scaling
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Pods</span
+                    ><span class="tech-tag">Services</span
+                    ><span class="tech-tag">Helm</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-black">
+                  <div class="t-icon"><i class="fa-brands fa-jenkins"></i></div>
+                  <h4>CI/CD Pipeline</h4>
+                  <p>Automated build, test, and deployment workflows</p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Jenkins</span
+                    ><span class="tech-tag">GitHub Actions</span
+                    ><span class="tech-tag">GitLab CI</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-panel panel-database" data-panel="database">
+            <div class="tech-panel-head">
+              <h3>Database Technologies</h3>
+              <p>Robust data storage solutions for modern applications</p>
+            </div>
+            <div class="row g-4">
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-blue2">
+                  <div class="t-icon"><i class="fa-solid fa-database"></i></div>
+                  <h4>PostgreSQL</h4>
+                  <p>
+                    Advanced open-source relational database with JSON support
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">ACID</span
+                    ><span class="tech-tag">JSON</span
+                    ><span class="tech-tag">Extensions</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-green2">
+                  <div class="t-icon">
+                    <span style="font-weight: 800; font-size: 0.95rem"
+                      >Mongo</span
+                    >
+                  </div>
+                  <h4>MongoDB</h4>
+                  <p>
+                    Flexible NoSQL document database for modern applications
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Documents</span
+                    ><span class="tech-tag">Aggregation</span
+                    ><span class="tech-tag">Sharding</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-red">
+                  <div class="t-icon"><i class="fa-solid fa-fire"></i></div>
+                  <h4>Redis</h4>
+                  <p>
+                    In-memory data structure store for caching and real-time
+                    applications
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Cache</span
+                    ><span class="tech-tag">Pub/Sub</span
+                    ><span class="tech-tag">Streams</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-amber">
+                  <div class="t-icon"><i class="fa-solid fa-database"></i></div>
+                  <h4>MySQL</h4>
+                  <p>
+                    Popular open-source relational database management system
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">InnoDB</span
+                    ><span class="tech-tag">Replication</span
+                    ><span class="tech-tag">Clustering</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-purple">
+                  <div class="t-icon">
+                    <i class="fa-solid fa-chart-simple"></i>
+                  </div>
+                  <h4>Elasticsearch</h4>
+                  <p>
+                    Distributed search and analytics engine for complex queries
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Search</span
+                    ><span class="tech-tag">Analytics</span
+                    ><span class="tech-tag">Kibana</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="tech-card t-indigo-dark">
+                  <div class="t-icon">
+                    <i class="fa-solid fa-diagram-project"></i>
+                  </div>
+                  <h4>GraphQL</h4>
+                  <p>
+                    Query language and runtime for APIs with flexible data
+                    fetching
+                  </p>
+                  <div class="tech-tags">
+                    <span class="tech-tag">Schema</span
+                    ><span class="tech-tag">Resolvers</span
+                    ><span class="tech-tag">Apollo</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+      <div class="container-xl px-3 px-lg-4">
+        <div class="text-center mb-5 pb-3">
+          <div class="section-badge mb-4">
+            <i class="fa-solid fa-heart"></i>
+            <span>Client Testimonials</span>
+          </div>
+          <h2 class="section-title">
+            <span class="dark">What Our</span>
+            <span class="text-grad"> Clients Say</span>
+          </h2>
+          <p class="section-sub">
+            Don't just take our word for it. Here's what our clients have to say
+            about working with us.
+          </p>
+        </div>
+
+        <div
+          id="testimonialCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+          data-bs-interval="5000"
+          data-bs-pause="hover"
+          data-bs-touch="true"
+        >
+          <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="hover-grad"></div>
+                  <div
+                    class="d-flex flex-column flex-md-row gap-3 align-items-start align-items-md-center justify-content-between mb-4 position-relative"
+                  >
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                      </div>
+                      <div>
+                        <div class="stars d-flex gap-1">
+                          <i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="rating-label">5.0 Rating</div>
+                      </div>
+                    </div>
+                    <div class="verified-badge">
+                      <i class="fa-solid fa-circle-check"></i
+                      ><span>Verified</span>
+                    </div>
+                  </div>
+                  <blockquote class="testimonial-quote">
+                    "Clarity transformed our entire digital presence. Their
+                    team's expertise and dedication resulted in a 300% increase
+                    in our online sales. Absolutely phenomenal work!"
+                  </blockquote>
+                  <div class="testimonial-divider"></div>
+                  <div
+                    class="d-flex align-items-center justify-content-center justify-content-md-between position-relative gap-3"
+                  >
+                    <div
+                      class="d-flex flex-column flex-md-row align-items-center gap-3 text-center text-md-start"
+                    >
+                      <div class="author-avatar-wrap">
+                        <img
+                          src="./assets/avatar-1-CwUcGkzI.jpg"
+                          alt="Ahmed Al-Farsi"
+                          class="author-avatar"
+                        />
+                        <div class="author-verified">
+                          <i class="fa-solid fa-check"></i>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="author-name">Ahmed Al-Farsi</div>
+                        <div class="author-role">CEO, RetailMax</div>
+                        <div
+                          class="author-linkedin justify-content-center justify-content-md-start"
+                        >
+                          <i class="fa-brands fa-linkedin"></i
+                          ><span>Verified on LinkedIn</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="author-metric text-end d-none d-md-block">
+                      <div class="val">300%</div>
+                      <div class="lbl">Growth</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="hover-grad"></div>
+                  <div
+                    class="d-flex flex-column flex-md-row gap-3 align-items-start align-items-md-center justify-content-between mb-4 position-relative"
+                  >
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                      </div>
+                      <div>
+                        <div class="stars d-flex gap-1">
+                          <i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="rating-label">5.0 Rating</div>
+                      </div>
+                    </div>
+                    <div class="verified-badge">
+                      <i class="fa-solid fa-circle-check"></i
+                      ><span>Verified</span>
+                    </div>
+                  </div>
+                  <blockquote class="testimonial-quote">
+                    "The telemedicine platform they built for us has
+                    revolutionized how we serve our patients. The security,
+                    reliability, and user experience are all top-notch."
+                  </blockquote>
+                  <div class="testimonial-divider"></div>
+                  <div
+                    class="d-flex align-items-center justify-content-center justify-content-md-between position-relative gap-3"
+                  >
+                    <div
+                      class="d-flex flex-column flex-md-row align-items-center gap-3 text-center text-md-start"
+                    >
+                      <div class="author-avatar-wrap">
+                        <img
+                          src="./assets/avatar-2-DvihTPKl.jpg"
+                          alt="Dr. Michael Chen"
+                          class="author-avatar"
+                        />
+                        <div class="author-verified">
+                          <i class="fa-solid fa-check"></i>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="author-name">Dr. Michael Chen</div>
+                        <div class="author-role">Director, MedCare</div>
+                        <div
+                          class="author-linkedin justify-content-center justify-content-md-start"
+                        >
+                          <i class="fa-brands fa-linkedin"></i
+                          ><span>Verified on LinkedIn</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="author-metric text-end d-none d-md-block">
+                      <div class="val">100K+</div>
+                      <div class="lbl">Patients</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="hover-grad"></div>
+                  <div
+                    class="d-flex flex-column flex-md-row gap-3 align-items-start align-items-md-center justify-content-between mb-4 position-relative"
+                  >
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                      </div>
+                      <div>
+                        <div class="stars d-flex gap-1">
+                          <i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="rating-label">5.0 Rating</div>
+                      </div>
+                    </div>
+                    <div class="verified-badge">
+                      <i class="fa-solid fa-circle-check"></i
+                      ><span>Verified</span>
+                    </div>
+                  </div>
+                  <blockquote class="testimonial-quote">
+                    "Working with Clarity was a game-changer. Their mobile
+                    banking app exceeded all our expectations and has processed
+                    over $1 billion in transactions."
+                  </blockquote>
+                  <div class="testimonial-divider"></div>
+                  <div
+                    class="d-flex align-items-center justify-content-center justify-content-md-between position-relative gap-3"
+                  >
+                    <div
+                      class="d-flex flex-column flex-md-row align-items-center gap-3 text-center text-md-start"
+                    >
+                      <div class="author-avatar-wrap">
+                        <img
+                          src="./assets/avatar-3-MKRsHcFc.jpg"
+                          alt="Eslam Salah"
+                          class="author-avatar"
+                        />
+                        <div class="author-verified">
+                          <i class="fa-solid fa-check"></i>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="author-name">Eslam Salah</div>
+                        <div class="author-role">CTO, FinanceFlow</div>
+                        <div
+                          class="author-linkedin justify-content-center justify-content-md-start"
+                        >
+                          <i class="fa-brands fa-linkedin"></i
+                          ><span>Verified on LinkedIn</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="author-metric text-end d-none d-md-block">
+                      <div class="val">$1B+</div>
+                      <div class="lbl">Processed</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="hover-grad"></div>
+                  <div
+                    class="d-flex flex-column flex-md-row gap-3 align-items-start align-items-md-center justify-content-between mb-4 position-relative"
+                  >
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                      </div>
+                      <div>
+                        <div class="stars d-flex gap-1">
+                          <i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="rating-label">5.0 Rating</div>
+                      </div>
+                    </div>
+                    <div class="verified-badge">
+                      <i class="fa-solid fa-circle-check"></i
+                      ><span>Verified</span>
+                    </div>
+                  </div>
+                  <blockquote class="testimonial-quote">
+                    "The AI-powered analytics dashboard they created has given
+                    us insights we never had before. Our decision-making process
+                    has become so much more data-driven and effective."
+                  </blockquote>
+                  <div class="testimonial-divider"></div>
+                  <div
+                    class="d-flex align-items-center justify-content-center justify-content-md-between position-relative gap-3"
+                  >
+                    <div
+                      class="d-flex flex-column flex-md-row align-items-center gap-3 text-center text-md-start"
+                    >
+                      <div class="author-avatar-wrap">
+                        <img
+                          src="./assets/avatar-4-CDQD_dyw.jpg"
+                          alt="James Wilson"
+                          class="author-avatar"
+                        />
+                        <div class="author-verified">
+                          <i class="fa-solid fa-check"></i>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="author-name">James Wilson</div>
+                        <div class="author-role">
+                          VP of Operations, TechCorp
+                        </div>
+                        <div
+                          class="author-linkedin justify-content-center justify-content-md-start"
+                        >
+                          <i class="fa-brands fa-linkedin"></i
+                          ><span>Verified on LinkedIn</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="author-metric text-end d-none d-md-block">
+                      <div class="val">10X</div>
+                      <div class="lbl">Insights</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="hover-grad"></div>
+                  <div
+                    class="d-flex flex-column flex-md-row gap-3 align-items-start align-items-md-center justify-content-between mb-4 position-relative"
+                  >
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                      </div>
+                      <div>
+                        <div class="stars d-flex gap-1">
+                          <i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i
+                          ><i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="rating-label">5.0 Rating</div>
+                      </div>
+                    </div>
+                    <div class="verified-badge">
+                      <i class="fa-solid fa-circle-check"></i
+                      ><span>Verified</span>
+                    </div>
+                  </div>
+                  <blockquote class="testimonial-quote">
+                    "Their cloud migration service was flawless. Zero downtime,
+                    improved performance, and significant cost savings. The
+                    team's expertise is unmatched."
+                  </blockquote>
+                  <div class="testimonial-divider"></div>
+                  <div
+                    class="d-flex align-items-center justify-content-center justify-content-md-between position-relative gap-3"
+                  >
+                    <div
+                      class="d-flex flex-column flex-md-row align-items-center gap-3 text-center text-md-start"
+                    >
+                      <div class="author-avatar-wrap">
+                        <img
+                          src="./assets/avatar-4-CDQD_dyw.jpg"
+                          alt="Omar Wael"
+                          class="author-avatar"
+                        />
+                        <div class="author-verified">
+                          <i class="fa-solid fa-check"></i>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="author-name">Omar Wael</div>
+                        <div class="author-role">IT Director, GlobalTech</div>
+                        <div
+                          class="author-linkedin justify-content-center justify-content-md-start"
+                        >
+                          <i class="fa-brands fa-linkedin"></i
+                          ><span>Verified on LinkedIn</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="author-metric text-end d-none d-md-block">
+                      <div class="val">0%</div>
+                      <div class="lbl">Downtime</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="carousel-indicators carousel-indicators-custom"
+            id="testimonialIndicators"
+          >
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="3"
+              aria-label="Slide 4"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="4"
+              aria-label="Slide 5"
+            ></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+      <div class="container-xl px-3 px-lg-4">
+        <div class="text-center mb-5 pb-3">
+          <div class="section-badge mb-4">
+            <i class="fa-solid fa-circle-question"></i>
+            <span>FAQ</span>
+          </div>
+          <h2 class="section-title">
+            <span class="dark">Frequently Asked</span>
+            <span class="text-grad"> Questions</span>
+          </h2>
+          <p class="section-sub">
+            Find answers to common questions about our services, process, and
+            how we can help transform your business.
+          </p>
+        </div>
+
+        <input type="radio" name="faq" id="faq1" class="faq-a1" hidden />
+        <input type="radio" name="faq" id="faq2" class="faq-a2" hidden />
+        <input type="radio" name="faq" id="faq3" class="faq-a3" hidden />
+        <input type="radio" name="faq" id="faq4" class="faq-a4" hidden />
+        <input type="radio" name="faq" id="faq5" class="faq-a5" hidden />
+        <input type="radio" name="faq" id="faq6" class="faq-a6" hidden />
+        <input
+          type="radio"
+          name="faq"
+          id="faq0"
+          class="faq-a0"
+          hidden
+          checked
+        />
+        <div class="faq-list">
+          <div class="faq-item">
+            <label class="faq-question" for="faq1">
+              <span>What services does Clarity offer?</span>
+              <span class="faq-icon"
+                ><i class="fa-solid fa-chevron-down"></i
+              ></span>
+            </label>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  We offer a comprehensive range of digital services including
+                  web development, mobile applications, cloud solutions, AI
+                  &amp; machine learning, digital marketing, and UI/UX design.
+                  Our team specializes in creating custom solutions tailored to
+                  your specific business needs, from initial concept through to
+                  deployment and ongoing support.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <label class="faq-question" for="faq2">
+              <span>How long does a typical project take?</span>
+              <span class="faq-icon"
+                ><i class="fa-solid fa-chevron-down"></i
+              ></span>
+            </label>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  Project timelines vary based on complexity and scope. A simple
+                  website might take 4-6 weeks, while a complex web application
+                  or mobile app could take 3-6 months. We provide detailed
+                  project timelines during our initial consultation and keep you
+                  updated throughout the development process with regular
+                  milestones and deliverables.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <label class="faq-question" for="faq3">
+              <span>What is your development process?</span>
+              <span class="faq-icon"
+                ><i class="fa-solid fa-chevron-down"></i
+              ></span>
+            </label>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p class="mb-3">
+                  We follow an agile development methodology that includes:
+                </p>
+                <ul>
+                  <li>
+                    <i class="fa-solid fa-check"></i
+                    ><span
+                      ><strong>Discovery &amp; Planning:</strong> Understanding
+                      your requirements and goals</span
+                    >
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-check"></i
+                    ><span
+                      ><strong>Design:</strong> Creating wireframes and visual
+                      designs</span
+                    >
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-check"></i
+                    ><span
+                      ><strong>Development:</strong> Building your solution with
+                      regular updates</span
+                    >
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-check"></i
+                    ><span
+                      ><strong>Testing:</strong> Rigorous QA and user
+                      testing</span
+                    >
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-check"></i
+                    ><span
+                      ><strong>Deployment:</strong> Launch and ongoing
+                      support</span
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <label class="faq-question" for="faq4">
+              <span>Do you provide ongoing support and maintenance?</span>
+              <span class="faq-icon"
+                ><i class="fa-solid fa-chevron-down"></i
+              ></span>
+            </label>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  Yes! We offer comprehensive support and maintenance packages
+                  to ensure your solution continues to perform optimally. This
+                  includes bug fixes, security updates, performance
+                  optimization, feature enhancements, and technical support. We
+                  can customize a maintenance plan that fits your specific needs
+                  and budget.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <label class="faq-question" for="faq5">
+              <span>What technologies do you work with?</span>
+              <span class="faq-icon"
+                ><i class="fa-solid fa-chevron-down"></i
+              ></span>
+            </label>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  We work with cutting-edge technologies across the full stack.
+                  For frontend, we use React, Vue.js, Angular, and Next.js. Our
+                  backend expertise includes Node.js, Python, Golang, and Java.
+                  We're proficient in cloud platforms like AWS, Azure, and
+                  Google Cloud, and work with both SQL and NoSQL databases. We
+                  always choose the best technology stack for your specific
+                  project requirements.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <label class="faq-question" for="faq6">
+              <span>How do you ensure project security and data privacy?</span>
+              <span class="faq-icon"
+                ><i class="fa-solid fa-chevron-down"></i
+              ></span>
+            </label>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  Security is our top priority. We implement industry-standard
+                  security practices including encryption, secure
+                  authentication, regular security audits, and compliance with
+                  data protection regulations (GDPR, HIPAA, etc.). All our
+                  developers sign NDAs, and we use secure development practices
+                  throughout the entire project lifecycle. We also provide
+                  security documentation and training for your team.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="contact-bg-grad"></div>
+      <div class="contact-blob tl"></div>
+      <div class="contact-blob br"></div>
+      <div class="container-xl px-3 px-lg-4 position-relative">
+        <div class="text-center mb-5 pb-3">
+          <div class="section-badge lg mb-4">
+            <i class="fa-solid fa-rocket"></i>
+            <span>Let's Start Your Journey</span>
+          </div>
+          <h2
+            class="display-4 fw-black mb-4"
+            style="
+              font-weight: 900;
+              line-height: 1.1;
+              font-size: clamp(2.2rem, 5vw, 4.5rem);
+            "
+          >
+            <span class="text-dark-c d-block">Ready to</span>
+            <span class="text-grad-tri d-block">Transform?</span>
+          </h2>
+          <p
+            class="mx-auto"
+            style="
+              font-size: 1.5rem;
+              color: #4b5563;
+              max-width: 56rem;
+              line-height: 1.7;
+            "
+          >
+            Take the first step towards digital excellence. Our experts are
+            ready to turn your vision into reality.
+          </p>
+        </div>
+
+        <div class="mx-auto" style="max-width: 72rem">
+          <div class="contact-card">
+            <div class="row g-0">
+              <div class="col-lg-8">
+                <div class="contact-form-wrap">
+                  <div class="mb-4">
+                    <h3>Get Your Free Consultation</h3>
+                    <p class="lead mb-0">
+                      Fill out the form and we'll get back to you within 24
+                      hours with a personalized proposal.
+                    </p>
+                  </div>
+
+                  <form id="contactForm" action="#" method="post">
+                    <div class="row g-4 mb-4">
+                      <div class="col-md-6">
+                        <label class="form-label form-label-c" for="firstName"
+                          >First Name *</label
+                        >
+                        <input
+                          type="text"
+                          id="firstName"
+                          name="firstName"
+                          class="form-control form-control-c"
+                          placeholder="John"
+                        />
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-label form-label-c" for="lastName"
+                          >Last Name *</label
+                        >
+                        <input
+                          type="text"
+                          id="lastName"
+                          name="lastName"
+                          class="form-control form-control-c"
+                          placeholder="Doe"
+                        />
+                      </div>
+                    </div>
+
+                    <div class="row g-4 mb-4">
+                      <div class="col-md-6">
+                        <label class="form-label form-label-c" for="email"
+                          >Email Address *</label
+                        >
+                        <input
+                          type="email"
+                          id="email"
+                          name="email"
+                          class="form-control form-control-c"
+                          placeholder="john@company.com"
+                        />
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-label form-label-c" for="company"
+                          >Company</label
+                        >
+                        <input
+                          type="text"
+                          id="company"
+                          name="company"
+                          class="form-control form-control-c"
+                          placeholder="Your Company Name"
+                        />
+                      </div>
+                    </div>
+
+                    <div class="mb-4">
+                      <label class="form-label form-label-c" for="interest"
+                        >Primary Interest</label
+                      >
+                      <div class="select-wrap">
+                        <select
+                          id="interest"
+                          name="interest"
+                          class="form-select form-select-c"
+                        >
+                          <option>Choose your focus area</option>
+                          <option>Web Development &amp; Design</option>
+                          <option>Mobile App Development</option>
+                          <option>Cloud &amp; Infrastructure</option>
+                          <option>AI &amp; Machine Learning</option>
+                          <option>Digital Marketing &amp; SEO</option>
+                          <option>Complete Digital Transformation</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down sel-icon"></i>
+                      </div>
+                    </div>
+
+                    <div class="mb-4">
+                      <label class="form-label form-label-c" for="timeline"
+                        >Timeline</label
+                      >
+                      <div class="select-wrap">
+                        <select
+                          id="timeline"
+                          name="timeline"
+                          class="form-select form-select-c"
+                        >
+                          <option>When do you want to start?</option>
+                          <option>Immediately</option>
+                          <option>Within 1 month</option>
+                          <option>Within 3 months</option>
+                          <option>Within 6 months</option>
+                          <option>Just exploring options</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down sel-icon"></i>
+                      </div>
+                    </div>
+
+                    <div class="mb-4">
+                      <span class="form-label form-label-c">Project Budget Range</span>
+                      <div class="row g-3">
+                        <div class="col-md-4">
+                          <label class="budget-option d-block">
+                            <input type="radio" name="budget" value="25k-50k" />
+                            <div class="budget-box">
+                              <div class="amt">$25K - $50K</div>
+                              <div class="sub">Growth</div>
+                            </div>
+                          </label>
+                        </div>
+                        <div class="col-md-4">
+                          <label class="budget-option d-block">
+                            <input
+                              type="radio"
+                              name="budget"
+                              value="50k-100k"
+                            />
+                            <div class="budget-box">
+                              <div class="amt">$50K - $100K</div>
+                              <div class="sub">Scale</div>
+                            </div>
+                          </label>
+                        </div>
+                        <div class="col-md-4">
+                          <label class="budget-option d-block">
+                            <input type="radio" name="budget" value="100k+" />
+                            <div class="budget-box">
+                              <div class="amt">$100K+</div>
+                              <div class="sub">Enterprise</div>
+                            </div>
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="mb-4">
+                      <label class="form-label form-label-c" for="message"
+                        >Tell us about your project</label
+                      >
+                      <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        class="form-control form-control-c"
+                        placeholder="Describe your project goals, challenges, and what success looks like for you..."
+                      ></textarea>
+                    </div>
+
+                    <div class="mb-4">
+                      <label class="check-c">
+                        <input
+                          type="checkbox"
+                          id="privacyAgree"
+                          name="privacyAgree"
+                        />
+                        <span
+                          >I agree to receive communications and accept the
+                          <a href="#" class="text-decoration-none"
+                            >Privacy Policy</a
+                          ></span
+                        >
+                      </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-submit border-0 w-100">
+                      <span>Get My Free Consultation</span>
+                      <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                  </form>
+                </div>
+              </div>
+
+              <div class="col-lg-4">
+                <div class="contact-side">
+                  <div class="overlay"></div>
+                  <div class="blob a"></div>
+                  <div class="blob b"></div>
+                  <div class="inner">
+                    <h4>Why Choose Clarity?</h4>
+                    <div class="side-features">
+                      <div class="side-feature">
+                        <div class="side-feature-icon">
+                          <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div>
+                          <h5>24-Hour Response</h5>
+                          <p>
+                            Quick turnaround on all inquiries with detailed
+                            project analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="side-feature">
+                        <div class="side-feature-icon">
+                          <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div>
+                          <h5>100% Satisfaction</h5>
+                          <p>
+                            Money-back guarantee if you're not completely
+                            satisfied
+                          </p>
+                        </div>
+                      </div>
+                      <div class="side-feature">
+                        <div class="side-feature-icon">
+                          <i class="fa-solid fa-users"></i>
+                        </div>
+                        <div>
+                          <h5>Expert Team</h5>
+                          <p>
+                            150+ certified professionals with 8+ years
+                            experience
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="side-direct">
+                      <h5>Direct Contact</h5>
+                      <div class="side-direct-list">
+                        <div class="side-direct-item">
+                          <i class="fa-solid fa-phone"></i
+                          ><span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="side-direct-item">
+                          <i class="fa-solid fa-envelope"></i
+                          ><span>hello@clarity.com</span>
+                        </div>
+                        <div class="side-direct-item">
+                          <i class="fa-solid fa-location-dot"></i
+                          ><span>San Francisco, CA</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <div class="container-xl px-3 px-lg-4">
+        <div class="footer-main">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-6">
+              <div class="footer-brand">
+                <div class="footer-brand-icon">
+                  <i class="fa-solid fa-cube"></i>
+                </div>
+                <span class="footer-brand-name">Clarity</span>
+              </div>
+              <p class="footer-desc">
+                Transforming businesses through innovative digital solutions and
+                cutting-edge technology.
+              </p>
+            </div>
+            <div class="col-md-6">
+              <div class="footer-socials justify-content-md-end">
+                <a
+                  href="#"
+                  class="footer-social text-decoration-none"
+                  aria-label="LinkedIn"
+                  ><i class="fa-brands fa-linkedin-in"></i
+                ></a>
+                <a
+                  href="#"
+                  class="footer-social text-decoration-none"
+                  aria-label="Twitter"
+                  ><i class="fa-brands fa-twitter"></i
+                ></a>
+                <a
+                  href="#"
+                  class="footer-social text-decoration-none"
+                  aria-label="GitHub"
+                  ><i class="fa-brands fa-github"></i
+                ></a>
+                <a
+                  href="#"
+                  class="footer-social text-decoration-none"
+                  aria-label="Dribbble"
+                  ><i class="fa-brands fa-dribbble"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="d-flex flex-column align-items-center gap-2">
+            <p class="footer-copy">&copy; 2025 Clarity. All rights reserved.</p>
+            <div class="footer-made">
+              <span>Made with</span>
+              <i class="fa-solid fa-heart"></i>
+              <span>for amazing experiences</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+ٍ
+
+
