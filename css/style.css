@@ -714,6 +714,10 @@ img {
   color: #fff;
   font-size: 1.6rem;
   margin-bottom: 1.5rem;
+  transition: transform 0.3s ease;
+}
+.tech-card:hover .t-icon {
+  transform: scale(1.1);
 }
 .tech-card h4 {
   font-size: 1.25rem;
